@@ -50,8 +50,8 @@ flutter:
         default_package: flutter_inappwebview_ios
       macos:
         default_package: flutter_inappwebview_macos
-      web:
-        default_package: flutter_inappwebview_web
+      # Web support removed: the web build never uses the webview RPC
+      # (gated off in the app) and the web package is an unused stub.
       # Windows support removed: see flutter_inappwebview_windows/pubspec.yaml.
 
   assets:
