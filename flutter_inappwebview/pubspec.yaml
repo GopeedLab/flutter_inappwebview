@@ -52,8 +52,7 @@ flutter:
         default_package: flutter_inappwebview_macos
       web:
         default_package: flutter_inappwebview_web
-      windows:
-        default_package: flutter_inappwebview_windows
+      # Windows support removed: see flutter_inappwebview_windows/pubspec.yaml.
 
   assets:
     - packages/flutter_inappwebview/assets/t_rex_runner/t-rex.html
